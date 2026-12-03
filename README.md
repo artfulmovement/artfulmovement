@@ -77,7 +77,7 @@ Models write the content, and a second model plays an average student to fail an
 
 **Scale:** 37 courses, 346 lessons, about 5,200 reviewed questions, 1,300 tests.
 
-[Showcase](https://github.com/artfulmovement/tutor-showcase) · [Live app](https://tutor.artfulmovementgroup.com)
+[Showcase](https://github.com/artfulmovement/tutor-showcase) · [Live app](https://learnforeveryone.com)
 
 ---
 
