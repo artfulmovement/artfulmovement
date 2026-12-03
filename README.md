@@ -5,8 +5,6 @@ Builder of automated content, trading and learning systems. Las Vegas.
 Most of what I build runs on one Mac mini: Python services, scheduled jobs, and Claude in the loop.
 The code lives in private repos. The projects below show what each one does, with real numbers.
 
-<img src="assets/stats.svg" alt="GitHub activity card" width="100%">
-
 <!-- stats:start -->
 | Metric | Count |
 | --- | ---: |
@@ -103,7 +101,7 @@ Logging is one tap to confirm last session's numbers, and it keeps working offli
 ![Scaleterra](assets/scaleterra.jpg)
 
 A multi-tenant platform that finds where small restaurants and shops lose margin.
-One codebase serves every customer, with row-level security and per-tenant feature flags. Built with a small founding team.
+One codebase serves every customer, with row-level security and per-tenant feature flags.
 
 **Stack:** TypeScript, Next.js, React, Supabase, Postgres, Vercel, Claude API.
 
