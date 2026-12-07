@@ -8,15 +8,15 @@ The code lives in private repos. The projects below show what each one does, wit
 <!-- stats:start -->
 | Metric | Count |
 | --- | ---: |
-| Contributions, last 12 months | 7,859 |
-| Commits, last 12 months | 4,996 |
-| Merged pull requests, last 12 months | 2,690 |
-| Days with activity, last 12 months | 162 |
-| Commits, all time | 4,996 |
-| Merged pull requests, all time | 2,690 |
+| Contributions, last 12 months | 7,881 |
+| Commits, last 12 months | 5,008 |
+| Merged pull requests, last 12 months | 2,698 |
+| Days with activity, last 12 months | 163 |
+| Commits, all time | 5,008 |
+| Merged pull requests, all time | 2,698 |
 | Repositories | 16 |
 
-<sub>Most work lives in private repos. Numbers refresh daily; last run 2026-12-06.</sub>
+<sub>Most work lives in private repos. Numbers refresh daily; last run 2026-12-07.</sub>
 <!-- stats:end -->
 
 ---
