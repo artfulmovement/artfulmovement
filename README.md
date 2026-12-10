@@ -19,6 +19,52 @@ The code lives in private repos. The projects below show what each one does, wit
 <sub>Most work lives in private repos. Numbers refresh daily; last run 2026-12-10.</sub>
 <!-- stats:end -->
 
+
+---
+
+### Learn For Everyone
+
+![Learn For Everyone](assets/learnforeveryone.jpg)
+
+A learning app with short lessons, quizzes and practice that tracks mastery per concept.
+Models write the content, and a second model plays an average student to fail anything a kid could not read or solve.
+
+**Stack:** Python, FastAPI, SQLite, React, TypeScript, Vite, Tailwind, Claude API.
+
+**Scale:** 37 courses, 346 lessons, about 5,200 reviewed questions, 1,300 tests.
+
+[Showcase](https://github.com/artfulmovement/learnforeveryone-showcase) · [Live app](https://learnforeveryone.com)
+
+---
+
+### Trading desk
+
+![Trading desk](assets/trading-desk.jpg)
+
+An on-chain trading desk for microcap tokens on EVM chains and Solana.
+Rules must pass a significance test twice before they can alert, and every trade runs under hard caps and a kill switch.
+
+**Stack:** Python, SQLite, web3.py, FastAPI, Textual, python-telegram-bot, launchd.
+
+**Scale:** 465 numbered releases since September 2026. 17,951 tests, 36 scheduled jobs, 558 tables across 8 databases.
+
+[Showcase](https://github.com/artfulmovement/trading-desk-showcase)
+
+---
+
+### Scaleterra
+
+![Scaleterra](assets/scaleterra.jpg)
+
+A multi-tenant platform that finds where small restaurants and shops lose margin.
+One codebase serves every customer, with row-level security and per-tenant feature flags.
+
+**Stack:** TypeScript, Next.js, React, Supabase, Postgres, Vercel, Claude API.
+
+**Scale:** 52 app pages, 38 migrations, 115 platform commits, 4 scheduled jobs.
+
+[Showcase](https://github.com/artfulmovement/scaleterra-showcase) · [scaleterra.ai](https://www.scaleterra.ai)
+
 ---
 
 ### MLB Highlights
@@ -51,36 +97,6 @@ It renders stills, checks every logo against the real file, banks assets, and re
 
 ---
 
-### Trading desk
-
-![Trading desk](assets/trading-desk.jpg)
-
-An on-chain trading desk for microcap tokens on EVM chains and Solana.
-Rules must pass a significance test twice before they can alert, and every trade runs under hard caps and a kill switch.
-
-**Stack:** Python, SQLite, web3.py, FastAPI, Textual, python-telegram-bot, launchd.
-
-**Scale:** 465 numbered releases since September 2026. 17,951 tests, 36 scheduled jobs, 558 tables across 8 databases.
-
-[Showcase](https://github.com/artfulmovement/trading-desk-showcase)
-
----
-
-### Tutor
-
-![Tutor](assets/tutor.jpg)
-
-A learning app with short lessons, quizzes and practice that tracks mastery per concept.
-Models write the content, and a second model plays an average student to fail anything a kid could not read or solve.
-
-**Stack:** Python, FastAPI, SQLite, React, TypeScript, Vite, Tailwind, Claude API.
-
-**Scale:** 37 courses, 346 lessons, about 5,200 reviewed questions, 1,300 tests.
-
-[Showcase](https://github.com/artfulmovement/tutor-showcase) · [Live app](https://learnforeveryone.com)
-
----
-
 ### Vita
 
 <img src="assets/vita.jpg" alt="Vita home screen" width="300">
@@ -93,18 +109,3 @@ Logging is one tap to confirm last session's numbers, and it keeps working offli
 **Scale:** 626 commits since July 2026, 47 screens, 1,663 API tests, 865 exercise form guides.
 
 [Showcase](https://github.com/artfulmovement/vita-showcase)
-
----
-
-### Scaleterra
-
-![Scaleterra](assets/scaleterra.jpg)
-
-A multi-tenant platform that finds where small restaurants and shops lose margin.
-One codebase serves every customer, with row-level security and per-tenant feature flags.
-
-**Stack:** TypeScript, Next.js, React, Supabase, Postgres, Vercel, Claude API.
-
-**Scale:** 52 app pages, 38 migrations, 115 platform commits, 4 scheduled jobs.
-
-[Showcase](https://github.com/artfulmovement/scaleterra-showcase) · [scaleterra.ai](https://www.scaleterra.ai)
