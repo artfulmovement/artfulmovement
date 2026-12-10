@@ -31,7 +31,7 @@ Models write the content, and a second model plays an average student to fail an
 
 **Stack:** Python, FastAPI, SQLite, React, TypeScript, Vite, Tailwind, Claude API.
 
-**Scale:** 37 courses, 346 lessons, about 5,200 reviewed questions, 1,300 tests.
+**Scale:** 183 courses, 1,796 lessons, about 31,500 reviewed questions, 1,600 tests.
 
 [Showcase](https://github.com/artfulmovement/learnforeveryone-showcase) · [Live app](https://learnforeveryone.com)
 
